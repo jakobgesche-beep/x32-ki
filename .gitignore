@@ -33,9 +33,13 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
-# vercel
+# vercel / cloudflare
 .vercel
+.wrangler
+dist/
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/src/generated/prisma
